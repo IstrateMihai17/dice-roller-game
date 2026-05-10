@@ -1,0 +1,38 @@
+.game{
+    display:grid; 
+    grid-template-columns:375px  
+}
+.pictures{
+    display:flex;
+    flex-direction:row ;
+    vertical-align: middle;
+}
+.dice-image{
+    object-fit:contain ; 
+    height:150px; 
+    border-radius:20px;
+}
+.roll-css{
+    height:80px;
+    font-family:Arial ;
+    font-weight:bold;
+    background-color: rgb(39, 186, 217);
+    color:white ;
+    font-size:20px;
+    border-style:solid;
+    border-color:rgb(39, 186, 217); 
+    border-radius:5px;
+    cursor:pointer;
+}
+.roll-css:active{
+    width:370px;
+    opacity:0.7 ; 
+}
+.result{
+    font-size:20px;
+    font-family:Arial, Helvetica, sans-serif; 
+    color:plum;
+    font-weight:bold;
+    position:relative;
+    left:60px;
+}
